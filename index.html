@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IPL 2026 | Fan Made Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    /* TOP NOTICE BAR */
+    .top-banner {
+      background: #ffcc00;
+      color: #000;
+      text-align: center;
+      font-weight: bold;
+      padding: 12px;
+      animation: slideDown 1.2s ease;
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-100%); }
+      to { transform: translateY(0); }
+    }
+
+    header {
+      background: linear-gradient(90deg, #002f6c, #0059b3);
+      color: white;
+      padding: 20px 50px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: white;
+      margin-right: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: url("https://images.unsplash.com/photo-1605296867304-46d5465a13f1") center/cover;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+      animation: fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    section {
+      padding: 60px 50px;
+      background: white;
+      margin-bottom: 15px;
+      animation: fadeUp 1.5s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    section h2 {
+      color: #002f6c;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #f1f3f6;
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      font-weight: bold;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    table th, table td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: center;
+    }
+
+    table th {
+      background: #0059b3;
+      color: white;
+    }
+
+    footer {
+      background: #002f6c;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="top-banner">
+  ⚠️ FAN MADE WEBSITE – MADE BY <strong>SHUBHAJIT SARKAR</strong>
+</div>
+
+<header>
+  <h1>IPL 2026</h1>
+  <nav>
+    <a href="#teams">Teams</a>
+    <a href="#players">Top Players</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#points">Points</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Indian Premier League 2026</h2>
+  <p>The Biggest Cricket Festival on Earth</p>
+</div>
+
+<section id="teams">
+  <h2>IPL 2026 Teams</h2>
+  <div class="grid">
+    <div class="card">Chennai Super Kings</div>
+    <div class="card">Mumbai Indians</div>
+    <div class="card">Royal Challengers Bangalore</div>
+    <div class="card">Kolkata Knight Riders</div>
+    <div class="card">Rajasthan Royals</div>
+    <div class="card">Delhi Capitals</div>
+    <div class="card">Punjab Kings</div>
+    <div class="card">Sunrisers Hyderabad</div>
+    <div class="card">Lucknow Super Giants</div>
+    <div class="card">Gujarat Titans</div>
+  </div>
+</section>
+
+<section id="players">
+  <h2>Top Players of IPL 2026</h2>
+  <div class="grid">
+    <div class="card">Virat Kohli – RCB</div>
+    <div class="card">Rohit Sharma – MI</div>
+    <div class="card">MS Dhoni – CSK</div>
+    <div class="card">Jasprit Bumrah – MI</div>
+    <div class="card">Shubman Gill – GT</div>
+    <div class="card">Rashid Khan – GT</div>
+    <div class="card">KL Rahul – LSG</div>
+    <div class="card">Suryakumar Yadav – MI</div>
+  </div>
+</section>
+
+<section id="schedule">
+  <h2>Match Schedule (Sample)</h2>
+  <table>
+    <tr>
+      <th>Date</th>
+      <th>Match</th>
+      <th>Venue</th>
+    </tr>
+    <tr>
+      <td>22 March 2026</td>
+      <td>CSK vs MI</td>
+      <td>Chennai</td>
+    </tr>
+    <tr>
+      <td>23 March 2026</td>
+      <td>RCB vs KKR</td>
+      <td>Bangalore</td>
+    </tr>
+  </table>
+</section>
+
+<section id="points">
+  <h2>Points Table (Sample)</h2>
+  <table>
+    <tr>
+      <th>Team</th>
+      <th>Matches</th>
+      <th>Wins</th>
+      <th>Points</th>
+    </tr>
+    <tr>
+      <td>CSK</td>
+      <td>14</td>
+      <td>9</td>
+      <td>18</td>
+    </tr>
+    <tr>
+      <td>MI</td>
+      <td>14</td>
+      <td>8</td>
+      <td>16</td>
+    </tr>
+  </table>
+</section>
+
+<footer>
+  <p>© IPL 2026 | Fan Made Project</p>
+  <p><strong>Made by Shubhajit Sarkar</strong></p>
+</footer>
+
+</body>
+</html>
